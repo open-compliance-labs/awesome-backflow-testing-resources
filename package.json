@@ -1,0 +1,10 @@
+{
+  "name": "awesome-backflow-testing-resources",
+  "version": "1.0.0",
+  "description": "Open USC 10th/9th Edition & ASSE 5110 backflow prevention reference data, PSID pass/fail CLI validator, and curated cross-connection resources.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "validate:demo": "node scripts/validate-rpz-psid.mjs --assembly rpz --edition 10 --cv1 6.8 --cv2 1.8 --rvop 2.6"
+  }
+}
