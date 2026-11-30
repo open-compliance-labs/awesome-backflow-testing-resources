@@ -1,0 +1,83 @@
+{
+  "schema_version": "2026.1",
+  "standards": {
+    "usc_10th": {
+      "name": "USC FCCCHR Manual of Cross-Connection Control, 10th Edition",
+      "url": "https://fccchr.usc.edu/",
+      "assemblies": {
+        "rpz": {
+          "label": "Reduced Pressure Principle Assembly (RPZ / RPDA)",
+          "hazard_rating": "High (Backpressure + Backsiphonage)",
+          "check_1_min_psid": 5.0,
+          "check_1_must_exceed_rvop": true,
+          "check_2_min_psid": 1.0,
+          "check_2_must_hold_tight": true,
+          "rvop_min_psid": 2.0,
+          "notes": "Under USC 10th Ed., Check #1 must hold >= 5.0 PSID and be greater than RVOP; Relief Valve Opening Point (RVOP) must be >= 2.0 PSID; Check #2 must hold tight against backpressure."
+        },
+        "dcva": {
+          "label": "Double Check Valve Assembly (DCVA / DCDA)",
+          "hazard_rating": "Low (Backpressure + Backsiphonage)",
+          "check_1_min_psid": 1.0,
+          "check_2_min_psid": 1.0,
+          "rvop_min_psid": null,
+          "notes": "Both Check #1 and Check #2 must hold >= 1.0 PSID in the direction of flow."
+        },
+        "pvb": {
+          "label": "Pressure Vacuum Breaker (PVB / SVB)",
+          "hazard_rating": "High (Backsiphonage ONLY)",
+          "check_1_min_psid": 1.0,
+          "check_2_min_psid": null,
+          "air_inlet_min_psid": 1.0,
+          "notes": "Air inlet valve must open fully at >= 1.0 PSID; Check Valve #1 must hold >= 1.0 PSID in the direction of flow. Never install where backpressure can occur."
+        }
+      }
+    },
+    "usc_9th": {
+      "name": "USC FCCCHR Manual of Cross-Connection Control, 9th Edition (Legacy)",
+      "url": "https://fccchr.usc.edu/",
+      "assemblies": {
+        "rpz": {
+          "label": "Reduced Pressure Principle Assembly (RPZ / RPDA)",
+          "check_1_min_psid": 5.0,
+          "check_1_min_buffer_above_rvop": 3.0,
+          "check_2_min_psid": 1.0,
+          "rvop_min_psid": 2.0,
+          "notes": "Under legacy USC 9th Ed., Check #1 had to exceed RVOP by at least 3.0 PSID (and be >= 5.0 PSID)."
+        }
+      }
+    }
+  },
+  "state_authorities": [
+    {
+      "state": "CA",
+      "agency": "California State Water Resources Control Board (SWRCB)",
+      "regulation": "Cross-Connection Control Policy Handbook (CCCPH) / Title 17 CCR",
+      "url": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/cccph.html"
+    },
+    {
+      "state": "TX",
+      "agency": "Texas Commission on Environmental Quality (TCEQ)",
+      "regulation": "30 TAC §290.44(h) & Form TCEQ-20700 (BPAT)",
+      "url": "https://www.tceq.texas.gov/drinkingwater/cross-connection"
+    },
+    {
+      "state": "OR",
+      "agency": "Oregon Health Authority — Drinking Water Services",
+      "regulation": "OAR 333-061-0070 Cross Connection Control",
+      "url": "https://www.oregon.gov/oha/ph/healthyenvironments/drinkingwater/crossconnection/pages/index.aspx"
+    },
+    {
+      "state": "WA",
+      "agency": "Washington State Department of Health",
+      "regulation": "WAC 246-290-490 Cross-Connection Control",
+      "url": "https://doh.wa.gov/community-and-environment/drinking-water/regulation-and-compliance/cross-connection-control"
+    },
+    {
+      "state": "FL",
+      "agency": "Florida Department of Environmental Protection (FDEP)",
+      "regulation": "Chapter 62-555.360 FAC",
+      "url": "https://floridadep.gov/water/source-drinking-water/content/cross-connection-control"
+    }
+  ]
+}
